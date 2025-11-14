@@ -3,5 +3,5 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "devops_bucket" {
-  bucket = "modesta-devops-demo"
+    bucket = "modesta-devops-demo"
 }

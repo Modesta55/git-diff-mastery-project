@@ -18,7 +18,7 @@ By completing this project, you demonstrate your ability to:
 - Use `git diff` commands effectively in daily workflows  
 - Work with VS Code + WSL on Windows  
 - Use Git to manage YAML, JSON, Bash scripts, and Terraform files  
-- Produce documentation and screenshots suitable for a DevOps portfolio  
+- Produce clear documentation for a DevOps portfolio  
 
 ---
 
@@ -38,7 +38,7 @@ git-diff-mastery-project/
 └── docs/
     └── README.md
 
-
+###############################################################################################################
 🛠️ Tools Used
 
 Windows 10/11
@@ -55,15 +55,12 @@ YAML / JSON
 
 Linux Bash scripting
 
-
-
+###################################################################################################################
 🚀 Step-by-Step Workflow (End-to-End)
-
-This README includes all the steps required to reproduce the project exactly.
 
 STEP 1 — Open the Project in WSL + VS Code
 
-Open WSL terminal
+Open WSL terminal.
 
 Navigate to your DevOps folder:
 
@@ -93,10 +90,10 @@ scripts/deploy.sh
 scripts/cleanup.sh
 infrastructure/main.tf
 infrastructure/terraform.tfvars
-docs/README.md  ← this file you are currently reading
+docs/README.md
 
 
-Paste the correct content from your project setup.
+Paste the correct content from your project setup into each file.
 
 STEP 4 — Initialize Git
 
@@ -107,117 +104,57 @@ git add .
 git commit -m "feat: initial project setup"
 
 
-🎉 Your baseline version is created.
+Your baseline version is now created.
 
 STEP 5 — Make Realistic Modifications
 
-You will now make real-world DevOps-style changes to simulate a real workflow.
+Simulate real-world DevOps workflow changes:
 
-Modify deploy_config.yml
+deploy_config.yml: change number of instances and add timeout.
 
-Change number of instances
+scripts/deploy.sh: add a new validation echo.
 
-Add timeout
+infrastructure/terraform.tfvars: change environment from staging to production.
 
-Modify scripts/deploy.sh
+These changes allow testing every type of diff output.
 
-Add a new validation echo
+STEP 6 — Practice Git Diff Commands
 
-Modify infrastructure/terraform.tfvars
-
-Change environment from staging to production
-
-These changes will help you test every type of diff output.
-
-
-STEP 6 — Practice All Git Diff Commands
-
-Each section below tells you:
-
-✔ What to run
-✔ Why
-✔ When to take the screenshot
-✔ Title/caption for your LinkedIn documentation
-
-✅ 1. Check Unstaged Changes
-
-COMMAND:
+Check unstaged changes:
 
 git diff
 
 
-WHEN: Immediately after modifying files
-SCREENSHOT TITLE:
-Unstaged Changes — Raw Differences Before Staging
-
-✅ 2. Check Staged Changes
-
-Stage only two files:
+Check staged changes:
 
 git add deploy_config.yml scripts/deploy.sh
-
-
-Then run:
-
 git diff --staged
 
 
-WHEN: After staging selected files
-SCREENSHOT TITLE:
-Staged Changes — What Will Go Into the Commit
+Ignore whitespace changes:
 
-✅ 3. Ignore Whitespace Changes
-
-Introduce extra spaces in main.tf.
-
-Run:
-
-git diff --w
+git diff -w
 
 
-SCREENSHOT TITLE:
-Ignoring Whitespace Changes (git diff --w)
-
-✅ 4. Compare Two Commits
-
-Make a commit first:
-
-git commit -m "feat: updated config and scripts"
-
-
-Get commit hashes:
+Compare two commits:
 
 git log --oneline
-
-
-Then compare:
-
 git diff <hash1> <hash2>
 
 
-SCREENSHOT TITLE:
-Comparing Two Versions (git diff hash1 hash2)
+Compare unrelated files outside Git:
 
-✅ 5. Compare Unrelated Files
 git diff --no-index deploy_config.yml app_config.json
 
 
-SCREENSHOT TITLE:
-Comparing Files Outside Git Index (git diff --no-index)
+Word-level diff:
 
-✅ 6. Word-Level Diff
-git diff --word-diff deploy_config.yml
+git diff --word-diff
 
 
-SCREENSHOT TITLE:
-Word-Based Change Review (git diff --word-diff)
+Summary/stat of changes:
 
-✅ 7. Summary of File Changes
 git diff --stat
-
-
-SCREENSHOT TITLE:
-Summary of Changes (git diff --stat)
 
 STEP 7 — Final Commit
 
@@ -225,26 +162,6 @@ Once all experiments are completed:
 
 git add .
 git commit -m "feat: completed git diff mastery project"
-
-📸 Screenshot Checklist
-
-You should have 7 screenshots:
-
-Unstaged changes (git diff)
-
-Staged changes (git diff --staged)
-
-Whitespace ignored (git diff --w)
-
-Commit-to-commit diff (git diff hash1 hash2)
-
-File-to-file diff (git diff --no-index)
-
-Word-level diff (git diff --word-diff)
-
-Summary (git diff --stat)
-
-These form the evidence of your mastery.
 
 🧩 Real DevOps Use Cases Demonstrated
 
