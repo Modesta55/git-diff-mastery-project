@@ -3,5 +3,7 @@ app_name: flask-demo-app
 version: "1.0.0"
 deploy:
   strategy: rolling
-  instances: 2
+  instances: 3
   region: us-east-1
+  timeout: 30
+
